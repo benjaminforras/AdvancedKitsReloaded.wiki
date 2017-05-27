@@ -170,7 +170,7 @@ With arguments it will open up a GUI where you can edit the kit items.
 
 It will set a flag to the desired value.
 
-*See the [Flags]() wiki page.*
+*See the [Flags](https://github.com/TryHardDood/AdvancedKitsReloaded/wiki/Flags) wiki page.*
 
 **Usage:**
 
