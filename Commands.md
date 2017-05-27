@@ -1,7 +1,7 @@
 > All the commands explained here.
 > 
 > **Looking for just the permissions?**
-> [List of Permissions]()
+> [List of Permissions](https://github.com/TryHardDood/AdvancedKitsReloaded/wiki/Permissions)
 
 ## Index
 - [kit &lt;command&gt;](#kit-command)
