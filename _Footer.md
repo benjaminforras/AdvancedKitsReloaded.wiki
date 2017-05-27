@@ -1,0 +1,1 @@
+[~~*Install*~~]() (TODO) | [Commands](https://github.com/TryHardDood/AdvancedKitsReloaded/wiki/Commands) | [Permissions](https://github.com/TryHardDood/AdvancedKitsReloaded/wiki/Permissions) | [Flags](https://github.com/TryHardDood/AdvancedKitsReloaded/wiki/Flags)
