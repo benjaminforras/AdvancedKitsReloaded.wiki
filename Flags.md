@@ -132,7 +132,7 @@ When buying the kit, force the player to automatically use it?
 
 **Description:** 
 
-When using the kit, does it clear the player's inventory?
+When using the kit it clears the player's inventory
 
 **Example:** 
 
@@ -160,7 +160,7 @@ When using the kit, the player will recieve a chest with the items.
 
 **Default value:**  
 
-`false
+`false`
 
 [Back to top](#index)
 
